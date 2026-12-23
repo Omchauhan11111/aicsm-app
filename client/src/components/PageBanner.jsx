@@ -16,7 +16,7 @@ export default function PageBanner({ title, crumb, text, photo, action }) {
           <span aria-current="page">{crumb}</span>
         </nav>
         <h1 className="max-w-[16em] font-headline text-headline-xl">{title}</h1>
-        <p className="max-w-[56ch] font-headline text-body-md font-medium">{text}</p>
+        <p className="max-w-[56ch] text-balance font-headline text-body-md font-medium">{text}</p>
         {action && <Button to={action.to} className="mt-md">{action.label}</Button>}
       </div>
     </section>

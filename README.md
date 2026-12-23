@@ -25,11 +25,12 @@ Open http://localhost:5173
 
 | Folder | Content |
 |---|---|
-| `client/src/pages` | One file per page: Home, About, Study Centre, Courses, course types, Course Details, Insurance, Contact, Franchise |
+| `client/src/pages` | One file per page: Home, About, Study Centre, Courses, course types, Course Details, Insurance, the Interact menu pages, Media, News, Downloads, Contact, Franchise |
 | `client/src/components` | Shared parts: header, footer, menu, form |
 | `client/src/data` | Text, links and lists. Change content here |
 | `client/tailwind.config.js` | Colors, fonts and spacing |
 | `client/public/images` | Photos and logos |
+| `client/public/files` | PDF files of the Downloads page. Replace them when the courses or franchise rules change |
 | `server/src` | API and database |
 | `server/data` | Local database, created automatically |
 

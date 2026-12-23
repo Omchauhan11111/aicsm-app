@@ -104,7 +104,7 @@ export const faqs = [
   {
     question: 'Is the AICSM certificate valid for government jobs?',
     answer: 'Each department decides which computer certificates it accepts. Read the job notification, and ask the department before you apply. AICSM certificates can be verified online with the registration number.',
-    link: { label: 'See awards and certificates', to: links.awards },
+    link: { label: 'See what to check before you apply', to: links.governmentJobs },
   },
   {
     question: 'Is AICSM a training partner of NSDC?',

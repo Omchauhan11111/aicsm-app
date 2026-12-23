@@ -1,9 +1,8 @@
-import { useState } from 'react';
-import DocumentDialog from '../components/DocumentDialog.jsx';
 import Faqs from '../components/Faqs.jsx';
 import Icon from '../components/Icon.jsx';
 import IconCards from '../components/IconCards.jsx';
 import PageBanner from '../components/PageBanner.jsx';
+import PhotoCards from '../components/PhotoCards.jsx';
 import Section from '../components/Section.jsx';
 import SmartLink from '../components/SmartLink.jsx';
 import {
@@ -20,37 +19,6 @@ const shortcuts = [
   { label: 'Supported Sanstha', to: links.sanstha },
   { label: 'Questions', to: links.aboutFaq },
 ];
-
-function Awards() {
-  const [selected, setSelected] = useState(null);
-
-  return (
-    <>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
-        {awards.map((item) => (
-          <li key={item.image}>
-            <button
-              type="button"
-              aria-haspopup="dialog"
-              onClick={() => setSelected({ title: item.title, documents: [item] })}
-              className="group w-full h-full text-left bg-surface border border-border rounded-lg overflow-hidden flex flex-col hover:shadow-card transition-shadow duration-hover focus-ring"
-            >
-              <span className="w-full h-[220px] p-md bg-surface-tint flex items-center justify-center">
-                <img src={item.image} alt={item.alt} loading="lazy" className="max-w-full max-h-full object-contain" />
-              </span>
-              <span className="p-md flex flex-col gap-xs">
-                <span className="font-headline text-headline-sm group-hover:text-secondary">{item.title}</span>
-                {item.caption && <span className="font-body text-body-sm text-on-surface-muted break-words">{item.caption}</span>}
-                <span className="font-label text-label-md text-secondary group-hover:underline">View</span>
-              </span>
-            </button>
-          </li>
-        ))}
-      </ul>
-      <DocumentDialog selected={selected} onClose={() => setSelected(null)} />
-    </>
-  );
-}
 
 export default function About() {
   return (
@@ -140,7 +108,7 @@ export default function About() {
       </Section>
 
       <Section id="awards" title="AICSM Awards & Certificates">
-        <Awards />
+        <PhotoCards items={awards} />
       </Section>
 
       <Section id="supported-sanstha" title="AICSM Supported Sanstha" tinted>

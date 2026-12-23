@@ -3,6 +3,7 @@ import { faqs, summary } from './about.js';
 import { emails } from './contact.js';
 import { courseFaqs, courseTypes, coursesOf, eligibilityText, monthsText } from './courseList.js';
 import { insuranceFaqs } from './insurance.js';
+import { affiliationFaqs, examFaqs, freeFaqs, jobFaqs, placementFaqs, registrationFaqs } from './interact.js';
 import { socials } from './links.js';
 import { studyCentreFaqs } from './studyCentre.js';
 
@@ -43,7 +44,18 @@ const breadcrumb = (path, name) => ({
   ],
 });
 
-const faqsByPage = { '/about': faqs, '/study-centre': studyCentreFaqs, '/course-details': courseFaqs, '/insurance': insuranceFaqs };
+const faqsByPage = {
+  '/about': faqs,
+  '/study-centre': studyCentreFaqs,
+  '/course-details': courseFaqs,
+  '/insurance': insuranceFaqs,
+  '/training-placement': placementFaqs,
+  '/registration': registrationFaqs,
+  '/examination': examFaqs,
+  '/free-program': freeFaqs,
+  '/why-affiliation': affiliationFaqs,
+  '/certificate-government-jobs': jobFaqs,
+};
 
 const faqPage = (items) => ({
   '@type': 'FAQPage',

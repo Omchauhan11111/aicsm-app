@@ -31,17 +31,24 @@ export const links = {
   fireSafety: '/courses?category=Fire+%26+Safety',
   hotelManagement: '/courses?category=Hotel+%26+Hospitality',
 
+  placement: '/training-placement',
+  publications: '/publications',
+  registration: '/registration',
+  examination: '/examination',
+  career: '/career',
+  freeProgram: '/free-program',
+  whyAffiliation: '/why-affiliation',
+  governmentJobs: '/certificate-government-jobs',
+
+  media: '/media',
+  news: '/news-events',
+  downloads: '/downloads',
+
   contact: '/contact',
   studentEnquiry: '/contact#student-enquiry',
 
   // Still on the old website
   oldCenterSearch: `${OLD}/studycenter.php`,
-  placement: `${OLD}/TrainingPlacement.htm`,
-  examination: `${OLD}/Examination.htm`,
-  career: `${OLD}/Career.htm`,
-  news: `${OLD}/news_event.php`,
-  downloads: `${OLD}/Download.php`,
-  blog: 'https://blog.aicsm.com/',
   verification: `${OLD}/SrchByFrmNoOutSide.php`,
   terms: `${OLD}/TermsCondition.htm`,
   disclaimer: `${OLD}/Disclaimer.htm`,
