@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  [hidden] { display: none !important; }
+  section[id] { scroll-margin-top: 72px; }
+  strong, th { font-weight: 600; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .container-page { @apply w-[92%] max-w-[1720px] mx-auto; }
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-secondary; }
+  .ease-colors { @apply transition-colors duration-hover ease-hover; }
+  .heading { @apply font-headline text-headline-lg; }
+  .field {
+    @apply w-full min-h-[48px] scroll-mt-[120px] px-md py-sm rounded-sm bg-surface text-on-surface border border-border-input
+      font-body text-body-md placeholder:text-on-surface-muted
+      focus:outline-none focus:ring-[3px] focus:ring-secondary focus:ring-offset-2 focus:border-secondary;
+  }
+  .field[aria-invalid='true'] { @apply border-error; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
